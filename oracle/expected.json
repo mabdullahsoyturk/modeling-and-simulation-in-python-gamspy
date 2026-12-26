@@ -1,0 +1,1083 @@
+{
+  "models/chapters/chap01_exercises_5_6.py": {
+    "source": "chapters/chap01.ipynb",
+    "kind": "derived",
+    "note": "closed form",
+    "expected": {
+      "t_constant_velocity": 13.137931034482758,
+      "t_reach": 2.9591836734693877,
+      "t_total": 14.617522871217453
+    }
+  },
+  "models/chapters/chap01_falling_penny.py": {
+    "source": "chapters/chap01.ipynb",
+    "kind": "executed",
+    "expected": {
+      "x": 56.644,
+      "t": 8.817885349720552,
+      "v": 86.41527642726142
+    }
+  },
+  "models/chapters/chap05_exercise_1.py": {
+    "source": "chapters/chap05.ipynb",
+    "kind": "derived",
+    "note": "least-squares constant is the mean residual, computed with pandas",
+    "expected": {
+      "annual_growth": 0.07854997754347826,
+      "offset": -0.4189541517950971,
+      "objective": 0.0214354324338106
+    }
+  },
+  "models/chapters/chap05_linear_growth.py": {
+    "source": "chapters/chap05.ipynb",
+    "kind": "executed",
+    "expected": {
+      "annual_growth": 0.07224800083333333,
+      "p_1980": 4.725068679000005
+    }
+  },
+  "models/chapters/chap06_exercise_1.py": {
+    "source": "chapters/chap06.ipynb",
+    "kind": "derived",
+    "note": "modsim.leastsq on the run_simulation function of the notebook",
+    "rtol": 1e-05,
+    "expected": {
+      "alpha1": 0.01937574249088375,
+      "alpha2": 0.013914454919703546,
+      "objective": 0.2910248580415465
+    }
+  },
+  "models/chapters/chap06_proportional_growth.py": {
+    "source": "chapters/chap06.ipynb",
+    "kind": "executed",
+    "expected": {
+      "p_1980": 4.278670312606549,
+      "p_2016": 7.933675363546582
+    }
+  },
+  "models/chapters/chap07_exercises.py": {
+    "source": "chapters/chap07.ipynb",
+    "kind": "derived",
+    "note": "run_simulation and growth_func_quad of the notebook with p_0 = 1..25 billion",
+    "expected": {
+      "r": 0.025,
+      "K": 13.88888888888889,
+      "p_2016": [
+        3.9569484414944935,
+        6.454812063440153,
+        8.168890603315038,
+        9.415045138917106,
+        10.36019428715576,
+        11.100631971993355,
+        11.695712492360633,
+        12.18396791151232,
+        12.591478705831923,
+        12.936514007271892,
+        13.232244402017729,
+        13.488399649896236,
+        13.712320296728748,
+        13.90964653384974,
+        14.084782161519158,
+        14.241214782069147,
+        14.381741576422133,
+        14.508631579799559,
+        14.623744331907302,
+        14.728617978894569,
+        14.82453561284122,
+        14.912575863679516,
+        14.993651932639253,
+        15.068542030696955,
+        15.137913348745652
+      ]
+    }
+  },
+  "models/chapters/chap07_quadratic_growth.py": {
+    "source": "chapters/chap07.ipynb",
+    "kind": "executed",
+    "expected": {
+      "p_1980": 4.476555853233534,
+      "p_2016": 7.482254004183811,
+      "equilibrium": 13.88888888888889
+    }
+  },
+  "models/chapters/chap08_exercise_1.py": {
+    "source": "chapters/chap08.ipynb",
+    "kind": "derived",
+    "note": "run_simulation and alpha_func of the notebook, 1960 to 2100",
+    "expected": {
+      "p_2050": 9.5089085144336,
+      "p_2100": 8.624904633344439
+    }
+  },
+  "models/chapters/chap08_projection.py": {
+    "source": "chapters/chap08.ipynb",
+    "kind": "executed",
+    "expected": {
+      "p_2050": 10.175828154270302,
+      "p_2100": 12.58671867833247
+    }
+  },
+  "models/chapters/chap09_logistic_growth.py": {
+    "source": "chapters/chap09.ipynb",
+    "kind": "executed",
+    "note": "SymPy solution of the notebook evaluated with the parameters of chapter 7; the port integrates the differential equation by the trapezoidal rule, hence the tolerance",
+    "rtol": 1e-05,
+    "expected": {
+      "p_1980": 4.490771808655172,
+      "p_2016": 7.504045187802386,
+      "p_2100": 12.578322178720807
+    }
+  },
+  "models/chapters/chap11_exercise_1.py": {
+    "source": "chapters/chap11.ipynb",
+    "kind": "derived",
+    "note": "run_simulation of the notebook with the parameters of the exercise",
+    "expected": {
+      "total_infected": 0.3787177442414792
+    }
+  },
+  "models/chapters/chap11_sir.py": {
+    "source": "chapters/chap11.ipynb",
+    "kind": "executed",
+    "expected": {
+      "s": 0.520568077860108,
+      "i": 0.0006658154673060586,
+      "r": 0.4787661066725862
+    }
+  },
+  "models/chapters/chap12_vaccination.py": {
+    "source": "chapters/chap12.ipynb",
+    "kind": "executed",
+    "expected": {
+      "total_infected": [
+        0.468320811028781,
+        0.38728831880402126,
+        0.30650802853979753,
+        0.22923409016575969,
+        0.16136545700638427,
+        0.10879114105375787,
+        0.0728155898425179,
+        0.049938457998750074,
+        0.03552021675299155,
+        0.026121401417599333,
+        0.019688715782459176,
+        0.015072289809266115,
+        0.011622057998337987,
+        0.008955926391111535,
+        0.006838737800619332,
+        0.0051192862447051735,
+        0.003696496253713877,
+        0.0025004897965597295,
+        0.0014815326722661948,
+        0.0006033255857651743,
+        -0.00016121210941239666
+      ]
+    }
+  },
+  "models/chapters/chap13_exercise_1.py": {
+    "source": "chapters/chap13.ipynb",
+    "kind": "derived",
+    "note": "root_scalar on the simulation of the notebook",
+    "expected": {
+      "beta": 0.6258877567384574,
+      "time_between_contacts": 1.5977305662776762
+    }
+  },
+  "models/chapters/chap13_sweep_beta_gamma.py": {
+    "source": "chapters/chap13.ipynb",
+    "kind": "executed",
+    "expected": {
+      "total_infected": [
+        [
+          0.0846929424381071,
+          0.0054435591223862545,
+          0.0027357655411521797,
+          0.001826769346999102
+        ],
+        [
+          0.7856728470978496,
+          0.020877729052614313,
+          0.007235113852079311,
+          0.004366666487649051
+        ],
+        [
+          0.9361182541118539,
+          0.12887844306854424,
+          0.015929222442200408,
+          0.008129147084748212
+        ],
+        [
+          0.9736917715565451,
+          0.4707065289688116,
+          0.03860349666182916,
+          0.014241705308126296
+        ],
+        [
+          0.9845958628261559,
+          0.6860504839161878,
+          0.13243803845818214,
+          0.025707925046422053
+        ],
+        [
+          0.9877570386599304,
+          0.8077412057966198,
+          0.3467646196179077,
+          0.052853137318989885
+        ],
+        [
+          0.9886203255674237,
+          0.8794736867320927,
+          0.5305845371114153,
+          0.1332477176566631
+        ],
+        [
+          0.9888336877600417,
+          0.923023563962876,
+          0.6615532822708375,
+          0.2862577334855845
+        ],
+        [
+          0.9888795705171926,
+          0.9498533103273188,
+          0.7545952983288148,
+          0.4369993744563133
+        ],
+        [
+          0.9888877102258273,
+          0.9664030794908725,
+          0.8215339542923461,
+          0.5589462442192293
+        ],
+        [
+          0.9888887974106683,
+          0.9764926647014404,
+          0.8702193295826327,
+          0.6547812528906268
+        ]
+      ]
+    }
+  },
+  "models/chapters/chap14_contact_number.py": {
+    "source": "chapters/chap14.ipynb",
+    "kind": "executed",
+    "expected": {
+      "total_infected": [
+        [
+          0.010756340768063644,
+          0.0036416926514175607,
+          0.002190722188881611,
+          0.0015665254038139675
+        ],
+        [
+          0.11898421353185373,
+          0.010763463373360094,
+          0.005446688837466351,
+          0.003643953969662994
+        ],
+        [
+          0.5890954199973404,
+          0.030184952469116566,
+          0.010771139974975585,
+          0.006526163529085194
+        ],
+        [
+          0.8013385277185551,
+          0.131562924303259,
+          0.020916599304195316,
+          0.010779807499500693
+        ],
+        [
+          0.8965769637207062,
+          0.3964094037932606,
+          0.04614035896610047,
+          0.017639902596349066
+        ],
+        [
+          0.942929291399791,
+          0.5979016626615987,
+          0.13288938996079536,
+          0.030291868201986594
+        ],
+        [
+          0.966299311298026,
+          0.7284704154876106,
+          0.3118432512847451,
+          0.05882382948158804
+        ],
+        [
+          0.9781518959989762,
+          0.8144604459153759,
+          0.47832565854255393,
+          0.13358889291095588
+        ],
+        [
+          0.9840568957948106,
+          0.8722697237137128,
+          0.605687582114665,
+          0.2668895539427739
+        ],
+        [
+          0.9868823507202488,
+          0.9116692168795855,
+          0.7014254793376209,
+          0.40375121210421994
+        ],
+        [
+          0.988148177093735,
+          0.9386802509510287,
+          0.7738176405451065,
+          0.519583469821867
+        ]
+      ],
+      "contact_number": [
+        5.826622858890699,
+        3.855291554494803,
+        3.2819961710760888,
+        2.9446134928670804,
+        2.708398295501038,
+        2.528340435525754,
+        2.3838880089350005,
+        2.2639509105211872,
+        2.161874389219084,
+        2.073358233760443,
+        1.9954671465913083,
+        1.9261109405560226,
+        1.8637502379408573,
+        1.8072197383174406,
+        1.7556169212776036,
+        1.7082291520767998,
+        1.6644843391522286,
+        1.6239165818504988,
+        1.5861416669992414,
+        1.5508392168174905,
+        1.5177394381540845,
+        1.4866131231929731,
+        1.4572639915606402,
+        1.4295227472361267,
+        1.4032424106194334,
+        1.3782946119927852,
+        1.3545666189626142,
+        1.3319589307226476,
+        1.310383314675254,
+        1.289761191636744,
+        1.2700222981995712,
+        1.2511035712947034,
+        1.2329482122724797,
+        1.2155048970638562,
+        1.1987271060121607,
+        1.1825725523575936,
+        1.1670026925285657,
+        1.1519823046473054,
+        1.1374791242131121,
+        1.1234635279487604,
+        1.1099082584059248,
+        1.0967881832159492,
+        1.0840800839125149,
+        1.071762470095926,
+        1.0598154153958632,
+        1.0482204122521854,
+        1.0369602429964788,
+        1.0260188650998967,
+        1.0153813087707253,
+        1.0050335853501442
+      ]
+    }
+  },
+  "models/chapters/chap14_exercises_2_3.py": {
+    "source": "chapters/chap14.ipynb",
+    "kind": "derived",
+    "note": "exercise 2: closed form; exercise 3: simulation functions of the notebook",
+    "expected": {
+      "contact_number": 1.1580965107073908,
+      "peak_infected": [
+        [
+          0.011111111111111112,
+          0.011111111111111112,
+          0.011111111111111112,
+          0.011111111111111112
+        ],
+        [
+          0.011111111111111112,
+          0.011111111111111112,
+          0.011111111111111112,
+          0.011111111111111112
+        ],
+        [
+          0.07251625202361144,
+          0.011111111111111112,
+          0.011111111111111112,
+          0.011111111111111112
+        ],
+        [
+          0.16674930524118006,
+          0.011111111111111112,
+          0.011111111111111112,
+          0.011111111111111112
+        ],
+        [
+          0.25320567594298815,
+          0.03145476574610623,
+          0.011111111111111112,
+          0.011111111111111112
+        ],
+        [
+          0.3279787039108563,
+          0.07460561659948733,
+          0.011111111111111112,
+          0.011111111111111112
+        ],
+        [
+          0.3922684247450766,
+          0.1246557840478916,
+          0.021061825744754403,
+          0.011111111111111112
+        ],
+        [
+          0.4505774798166951,
+          0.17547190652480318,
+          0.04540806589797762,
+          0.011111111111111112
+        ],
+        [
+          0.4994189162840324,
+          0.22255092752005595,
+          0.07655501596359054,
+          0.016987308427898556
+        ],
+        [
+          0.544441792306513,
+          0.2684281089372711,
+          0.11162117820188767,
+          0.03255027145718621
+        ],
+        [
+          0.581180379378339,
+          0.3128439447569117,
+          0.1477422107258592,
+          0.05388627277783751
+        ]
+      ]
+    }
+  },
+  "models/chapters/chap15_coffee_cooling.py": {
+    "source": "chapters/chap15.ipynb",
+    "kind": "executed",
+    "expected": {
+      "T_final": 72.2996253904031,
+      "r_coffee": 0.011543084583953466
+    }
+  },
+  "models/chapters/chap15_exercises.py": {
+    "source": "chapters/chap15.ipynb",
+    "kind": "derived",
+    "note": "run_simulation and root_scalar as in the chapter, with the data of the milk",
+    "expected": {
+      "T_final": 18.499850754390966,
+      "r_milk": 0.13296078935466452
+    }
+  },
+  "models/chapters/chap15_root_finding.py": {
+    "source": "chapters/chap15.ipynb",
+    "kind": "executed",
+    "expected": {
+      "roots": [
+        2.0,
+        3.0
+      ]
+    }
+  },
+  "models/chapters/chap16_adding_milk.py": {
+    "source": "chapters/chap16.ipynb",
+    "kind": "executed",
+    "expected": {
+      "mix_first": 61.48016207445017,
+      "mix_last": 63.163122988668995,
+      "sweep": [
+        61.48016207445017,
+        62.038504723221756,
+        62.41523287417198,
+        62.66942105060918,
+        62.84092835336187,
+        62.95664874330995,
+        63.03472826782466,
+        63.08741053195444,
+        63.122956611046085,
+        63.14694046518868,
+        63.163122988668995
+      ],
+      "best_time": 30.0,
+      "r_coffee": 0.01161022314227386
+    }
+  },
+  "models/chapters/chap16_exercises.py": {
+    "source": "chapters/chap16.ipynb",
+    "kind": "derived",
+    "note": "exercise 1: closed form; exercise 2: run_and_mix of the notebook with r = 0 for the milk",
+    "expected": {
+      "r_milk": 0.14267107756641806,
+      "sweep": [
+        61.48016207445017,
+        61.41955320179363,
+        61.356804291944,
+        61.291839782380706,
+        61.22458144254798,
+        61.1549482796493,
+        61.08285644111549,
+        61.00821911362899,
+        60.93094641858307,
+        60.85094530384941,
+        60.76811943172442
+      ],
+      "best_time": 0.0
+    }
+  },
+  "models/chapters/chap18_exercise_1.py": {
+    "source": "chapters/chap18.ipynb",
+    "kind": "derived",
+    "note": "run_simulation of the notebook with dt=1",
+    "expected": {
+      "G": [
+        188.89086048392525,
+        98.81471989309155,
+        89.50052041874949
+      ],
+      "max_relative_error": 0.009707602008311058
+    }
+  },
+  "models/chapters/chap18_glucose_minimal_model.py": {
+    "source": "chapters/chap18.ipynb",
+    "kind": "executed",
+    "note": "ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "euler": {
+        "G": [
+          189.5864807144087,
+          97.98718979519101,
+          89.35544238925885
+        ],
+        "X": [
+          0.009734788136033975,
+          0.008841603086087004,
+          -0.0012283744279552053
+        ]
+      },
+      "ode": {
+        "G": [
+          188.25682078577674,
+          99.58670422188622,
+          89.6388138374535
+        ],
+        "X": [
+          0.009659438065831829,
+          0.00866972791854714,
+          -0.0012144131021277528
+        ]
+      }
+    }
+  },
+  "models/chapters/chap20_dropping_pennies.py": {
+    "source": "chapters/chap20.ipynb",
+    "kind": "executed",
+    "expected": {
+      "y_10": -108.99999999999977,
+      "t_end": 8.817885349720557,
+      "v_end": -86.41527642726143
+    }
+  },
+  "models/chapters/chap20_exercise_1.py": {
+    "source": "chapters/chap20.ipynb",
+    "kind": "derived",
+    "note": "run_solve_ivp with an event at contact. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "days": 62.933912570950135,
+      "v_end": -613487.6063841928
+    }
+  },
+  "models/chapters/chap21_exercises.py": {
+    "source": "chapters/chap21.ipynb",
+    "kind": "derived",
+    "note": "functions of the notebook with the data of the exercises. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "t_fast": 20.638271023452113,
+      "v_fast": -18.000000001193943,
+      "v_term": 21.689752432231924,
+      "C_d": 0.425870168766088
+    }
+  },
+  "models/chapters/chap21_penny_drag.py": {
+    "source": "chapters/chap21.ipynb",
+    "kind": "executed",
+    "note": "ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "C_d": 0.4445009981135434,
+      "t_sidewalk": 22.43979414109511,
+      "v_sidewalk": -17.99999999871347
+    }
+  },
+  "models/chapters/chap22_baseball.py": {
+    "source": "chapters/chap22.ipynb",
+    "kind": "executed",
+    "note": "ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "flight_time": 5.00486551458822,
+      "x_dist": 99.31065559904027,
+      "speed": 26.215443326536516,
+      "angle": -57.29914932143644
+    }
+  },
+  "models/chapters/chap22_exercise_3.py": {
+    "source": "chapters/chap22.ipynb",
+    "kind": "derived",
+    "note": "slope_func and drag_interp of the notebook combined. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "x_dist": 90.21405720469225,
+      "flight_time": 4.9194910692461615
+    }
+  },
+  "models/chapters/chap22_exercises_1_2.py": {
+    "source": "chapters/chap22.ipynb",
+    "kind": "derived",
+    "note": "systems and functions of the notebook. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "no_drag": {
+        "x_dist": 164.25925502413128,
+        "flight_time": 5.807441655010697
+      },
+      "denver": {
+        "x_dist": 105.78497426538038,
+        "flight_time": 5.107109037678824
+      }
+    }
+  },
+  "models/chapters/chap23_exercise_1.py": {
+    "source": "chapters/chap23.ipynb",
+    "kind": "derived",
+    "note": "nested root_scalar and maximize_scalar as outlined in the exercise. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "height_40": 7.2120355953289845,
+      "objective": 41.040482406528
+    }
+  },
+  "models/chapters/chap23_optimal_range.py": {
+    "source": "chapters/chap23.ipynb",
+    "kind": "executed",
+    "note": "maximize_scalar with xatol=1e-9. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "sweep": [
+        78.09268420967169,
+        84.10918215796082,
+        89.12558864470796,
+        93.16925903296053,
+        96.26684046994018,
+        98.44292562544071,
+        99.71973712899184,
+        100.11727111221091,
+        99.65364793567254,
+        98.34556153387244,
+        96.20878655638792,
+        93.25873652604267,
+        89.51108515655778,
+        84.9824747140782,
+        79.69134507869924,
+        73.6589254808799,
+        66.91043926733974,
+        59.476583134235725,
+        51.39535180890889,
+        42.71429584896608,
+        33.493325861060875
+      ],
+      "objective": 100.11802054753541
+    }
+  },
+  "models/chapters/chap24_exercise_1.py": {
+    "source": "chapters/chap24.ipynb",
+    "kind": "derived",
+    "note": "run_solve_ivp with the slope function asked for in the exercise. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "max_linear_velocity": 16.447499999999934,
+      "t_end": 2.857577139382895,
+      "r_end": 0.05500000000050551
+    }
+  },
+  "models/chapters/chap24_toilet_paper.py": {
+    "source": "chapters/chap24.ipynb",
+    "kind": "executed",
+    "expected": {
+      "t_end": 4.177777777777779,
+      "r_end": 0.05499999999999999,
+      "rotations": 199.47419534184198,
+      "k": 2.7925531914893616e-05
+    }
+  },
+  "models/chapters/chap25_exercise_1.py": {
+    "source": "chapters/chap25.ipynb",
+    "kind": "derived",
+    "note": "root_scalar on run_two_phases of the notebook",
+    "expected": {
+      "force": 2.1887902047864722
+    }
+  },
+  "models/chapters/chap25_turntable.py": {
+    "source": "chapters/chap25.ipynb",
+    "kind": "executed",
+    "expected": {
+      "t_push": 1.1482906550919223,
+      "t_stop": 3.8276355169730656,
+      "theta_stop": 1.6666666666666687,
+      "friction": 0.33333333333334414
+    }
+  },
+  "models/chapters/chap27_under_the_hood.py": {
+    "source": "chapters/chap27.ipynb",
+    "kind": "executed",
+    "note": "ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 1e-05,
+    "expected": {
+      "y_3": 7.3154788693047985
+    }
+  },
+  "models/examples/bungee1.py": {
+    "source": "examples/bungee1.ipynb",
+    "kind": "executed",
+    "note": "ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "t_low": 5.180850191877007,
+      "y_low": 5.396495536786382,
+      "max_acceleration": 16.6552023803806
+    }
+  },
+  "models/examples/bungee1_exercise.py": {
+    "source": "examples/bungee1.ipynb",
+    "kind": "derived",
+    "note": "root_scalar as asked in the exercise. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "L": 28.918063628399818
+    }
+  },
+  "models/examples/bungee2.py": {
+    "source": "examples/bungee2.ipynb",
+    "kind": "executed",
+    "note": "phase 2 stopped at the lowest point by an event on the velocity. The notebook passes the height above ground to cord_acc, whose formula expects the position relative to the attachment point; kept as is. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "cord_75": {
+        "t_phase_1": 2.251892995128083,
+        "v_phase_1": -22.38674289040604,
+        "y_low": 4.427604188191681
+      },
+      "cord_1": {
+        "t_phase_1": 2.2832433892540336,
+        "v_phase_1": -21.437744480018246,
+        "y_low": 5.363031074985589
+      }
+    }
+  },
+  "models/examples/filter.py": {
+    "source": "examples/filter.ipynb",
+    "kind": "derived",
+    "note": "closed form given in the notebook; the port discretises one period, hence the tolerance",
+    "rtol": 0.0001,
+    "expected": {
+      "ratios": [
+        0.9999802613756332,
+        0.9998026663382117,
+        0.9980319045036448,
+        0.9808266593818514,
+        0.8467330159648304,
+        0.4495645925385784,
+        0.15717672547758985,
+        0.050265590254250286,
+        0.015913478971147695
+      ],
+      "offsets": [
+        -0.3599952627020996,
+        -1.1382701830745394,
+        -3.5952737798681755,
+        -11.237840984624153,
+        -32.14190763534206,
+        -63.284247907949336,
+        -80.95693892096232,
+        -87.1187796579127,
+        -89.08818633038616
+      ]
+    }
+  },
+  "models/examples/glucose.py": {
+    "source": "examples/glucose.ipynb",
+    "kind": "executed",
+    "note": "local optimum, as with leastsq. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 0.001,
+    "expected": {
+      "objective": 325.5907506131893,
+      "G0": 271.62188424809926,
+      "k1": 0.024565599572659084,
+      "k2": 0.016179760109321605,
+      "k3": 1.33476008499427e-05
+    }
+  },
+  "models/examples/glucose_exercise.py": {
+    "source": "examples/glucose.ipynb",
+    "kind": "derived",
+    "note": "leastsq from the first two starting points. From the third one, (300, 0.01, 0.01, 2e-5), leastsq stops at a poor local optimum with negative k3 (sum of squares 1149), so it is not compared. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 0.0001,
+    "expected": {
+      "objectives": [
+        325.5907506131893,
+        325.5907753103783
+      ]
+    }
+  },
+  "models/examples/hiv_model.py": {
+    "source": "examples/hiv_model.ipynb",
+    "kind": "derived",
+    "note": "run_solve_ivp with the slope function asked for in the exercise. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "day_20": {
+        "R": 112.663001036176,
+        "L": 8.412801405829613,
+        "E": 58.101152864532345,
+        "V": 2086.878334615031
+      },
+      "day_40": {
+        "R": 2.7490170597642,
+        "L": 9.719166862304796,
+        "E": 1.6963080082260962,
+        "V": 89.09687013924432
+      },
+      "day_120": {
+        "R": 18.156383809233795,
+        "L": 0.6475499788458045,
+        "E": 0.2371964922355395,
+        "V": 11.920696370430194
+      }
+    }
+  },
+  "models/examples/insulin.py": {
+    "source": "examples/insulin.ipynb",
+    "kind": "derived",
+    "note": "leastsq and run_solve_ivp as asked in the exercises; errors from the fourth measurement on. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 0.001,
+    "expected": {
+      "I_initial": [
+        45.76532992040608,
+        24.55421715481526,
+        25.702699215723616
+      ],
+      "objective": 555.8568648897428,
+      "I0": 138.05703982495436,
+      "k": 0.10960426371136762,
+      "gamma": 0.0010663576473992087,
+      "G_T": 77.13275667048354,
+      "phi_1": 6.03180103332553,
+      "phi_2": 10.663576473992087
+    }
+  },
+  "models/examples/kitten.py": {
+    "source": "examples/kitten.ipynb",
+    "kind": "derived",
+    "note": "run_solve_ivp with the functions asked for in the exercises (the text expects about 76 s, 63 rad/s). ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "t_end": 76.1637369869308,
+      "theta": 1253.3333333315277,
+      "omega": 62.63509292026626,
+      "r": 0.020000000000050436
+    }
+  },
+  "models/examples/orbit.py": {
+    "source": "examples/orbit.ipynb",
+    "kind": "derived",
+    "note": "million km; run_solve_ivp with DOP853 and rtol=1e-11. The offset is a small difference of large numbers, hence the absolute tolerance",
+    "rtol": 1e-06,
+    "atol": 0.0002,
+    "expected": {
+      "x": 147.08993471598043,
+      "y": 0.13972710682446862,
+      "offset": 0.13972712207563598
+    }
+  },
+  "models/examples/plague.py": {
+    "source": "examples/plague.ipynb",
+    "kind": "executed",
+    "note": "best entry of the sweep over the number of doses",
+    "expected": {
+      "total_infected": [
+        0.1875955039953746,
+        0.17458071882622528,
+        0.16290983834857686,
+        0.15350834947768177,
+        0.1485650923152827,
+        0.15294595061102179,
+        0.1749644150235239,
+        0.21734316168444845,
+        0.2590710444883414,
+        0.27840288410342784,
+        0.2779145346228302,
+        0.2673574966927026,
+        0.25279694563572175
+      ],
+      "objective": 0.1485650923152827,
+      "doses": 4
+    }
+  },
+  "models/examples/plague_exercise.py": {
+    "source": "examples/plague.ipynb",
+    "kind": "derived",
+    "note": "best entry of the sweep over the number of doses, sweep_doses of the notebook with a price of 50",
+    "expected": {
+      "total_infected": [
+        0.1875955039953746,
+        0.1743247948919835,
+        0.16186489064019816,
+        0.15027269543863153,
+        0.13961230443995154,
+        0.12996358194403557,
+        0.12143480916638649,
+        0.11418037085597799,
+        0.10842378710730838,
+        0.10448337420345766,
+        0.10278809822691182,
+        0.10384617953405528,
+        0.10808357014846459,
+        0.11545011940928851,
+        0.12487748027930945,
+        0.13414988309928788,
+        0.14076454366302038,
+        0.1432024907477738,
+        0.14139228717345576,
+        0.13622953434928864,
+        0.1288888309908195,
+        0.12040298646488024,
+        0.11152660171117068,
+        0.1027509074946692,
+        0.09436692248570877
+      ],
+      "objective": 0.09436692248570877,
+      "doses": 24
+    }
+  },
+  "models/examples/spiderman.py": {
+    "source": "examples/spiderman.ipynb",
+    "kind": "executed",
+    "note": "ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 0.0001,
+    "expected": {
+      "x_final": 143.50961508211776,
+      "sweep": [
+        -23.252336251724913,
+        115.09791367294802,
+        143.50961508211776,
+        76.13782751958958,
+        -23.709984726412724
+      ],
+      "objective": 149.36700561505467
+    }
+  },
+  "models/examples/throwingaxe.py": {
+    "source": "examples/throwingaxe.ipynb",
+    "kind": "executed",
+    "expected": {
+      "x": 8.0,
+      "y": 1.0999999999999979,
+      "vx": 8.0,
+      "vy": -5.800000000000001,
+      "theta": -5.000000000000001,
+      "omega": -7.0
+    }
+  },
+  "models/examples/throwingaxe_exercise.py": {
+    "source": "examples/throwingaxe.ipynb",
+    "kind": "derived",
+    "note": "closed form: 2 + vy - g/2 = 1.5; the other initial conditions are kept",
+    "expected": {
+      "vy": 4.4,
+      "theta": -5.0
+    }
+  },
+  "models/examples/trees.py": {
+    "source": "examples/trees.ipynb",
+    "kind": "executed",
+    "note": "least-squares fits are flat near the optimum and leastsq stops at its default tolerance",
+    "rtol": 0.0001,
+    "expected": {
+      "model_1": {
+        "mean_abs_error": 4.251693738559428
+      },
+      "model_2": {
+        "params": [
+          11.464268938693166,
+          3.117880093278359
+        ],
+        "objective": 344.0868393418455,
+        "mean_abs_error": 3.6184897544027113
+      },
+      "model_3": {
+        "params": [
+          2.695935667708879,
+          2.64152034657856,
+          165.08358517338414
+        ],
+        "objective": 21.62573773028725,
+        "mean_abs_error": 0.8895329691149516
+      }
+    }
+  },
+  "models/examples/wall.py": {
+    "source": "examples/wall.ipynb",
+    "kind": "executed",
+    "note": "ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance. Both use linear interpolation of the measured temperatures.",
+    "rtol": 0.0001,
+    "expected": {
+      "T_C1": [
+        17.352514503163807,
+        17.99033994591489,
+        18.271260988878545
+      ],
+      "T_C2": [
+        14.06181572974606,
+        15.020191567759937,
+        16.564907121146344
+      ],
+      "Q_in": [
+        23.782703905739385,
+        21.969211237961975,
+        22.220250146334944
+      ],
+      "Q_out": [
+        9.125842689052059,
+        17.822968817435083,
+        4.4218861685428905
+      ]
+    }
+  },
+  "models/examples/yoyo.py": {
+    "source": "examples/yoyo.ipynb",
+    "kind": "derived",
+    "note": "start: SymPy solution of chapter 26 evaluated at Rmax; the rest: run_solve_ivp with the slope function asked for in the exercise. ODE reference: run_solve_ivp with rtol=1e-9; the port uses a fixed grid, hence the tolerance.",
+    "rtol": 5e-05,
+    "expected": {
+      "t_end": 0.8792178709234628,
+      "theta": 67.11465112482142,
+      "omega": 144.63064442486714,
+      "v": -1.9946923941969739,
+      "start": {
+        "a": -2.8886586067933218,
+        "alpha": 180.54116292458264,
+        "T": 0.345567069660334
+      }
+    }
+  }
+}
